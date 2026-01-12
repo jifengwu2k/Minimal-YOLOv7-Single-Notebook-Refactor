@@ -1,0 +1,7 @@
+hwc-bgrx-8888-ndarray-to-chw-rgb-0-1-tensor
+hwc-ndarray-letterbox
+matplotlib
+numpy
+opencv-python-headless
+torch
+torchvision
